@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rubicon Organics â€” AI Agent ROI Plan</title>
+<title>Rubicon Organics: AI Agent ROI Plan</title>
 <style>
   :root {
     --bg: #F5F7F4;
@@ -409,11 +409,11 @@
 <body>
 
 <div class="report-header">
-  <div class="header-eyebrow">Rubicon Organics Â· Internal Briefing</div>
-  <h1 class="header-title">AI Agent Strategy â€” Business Case &amp; Department Roadmap</h1>
-  <p class="header-sub">A structured assessment of our current Copilot Studio deployment, the operational problems it is solving, and a prioritised roadmap of eight additional AI agents â€” with quantified ROI â€” to bring self-serve intelligence to every core department.</p>
+  <div class="header-eyebrow">Rubicon Organics &middot; Internal Briefing</div>
+  <h1 class="header-title">AI Agent Strategy: Business Case and Department Roadmap</h1>
+  <p class="header-sub">A structured assessment of our current Copilot Studio deployment, the operational problems it is solving, and a prioritised roadmap of eight additional AI agents, each with quantified ROI, to bring self-serve intelligence to every core department.</p>
   <div class="header-meta">
-    <div class="meta-item">ERP System <strong>Dynamics 365 Business Central Â· PRODUCTION</strong></div>
+    <div class="meta-item">ERP System <strong>Dynamics 365 Business Central &middot; PRODUCTION</strong></div>
     <div class="meta-item">Company <strong>Live_RHC</strong></div>
     <div class="meta-item">Platform <strong>Microsoft Copilot Studio</strong></div>
     <div class="meta-item">Date <strong>July 2026</strong></div>
@@ -427,47 +427,47 @@
   <div class="exec-summary" style="margin-top: 44px;">
     <div class="exec-summary-label">Executive Summary</div>
     <p>
-      Over the past two weeks, we have built and published four production-grade AI agents inside Microsoft Copilot Studio, each connected directly to our live Dynamics 365 Business Central environment. These agents allow any member of the operations, procurement, and sales teams to query BC data in plain English â€” without logging into Business Central, without waiting for a report from Finance, and without any technical training. The agents return structured tables, flag exceptions, and produce downloadable Excel or Word files on demand.
+      Over the past two weeks, we have built and published four production-grade AI agents inside Microsoft Copilot Studio, each connected directly to our live Dynamics 365 Business Central environment. These agents allow any member of the operations, procurement, and sales teams to query BC data in plain English. No BC login required. No waiting for a Finance report. No technical training needed. The agents return structured tables, flag exceptions, and produce downloadable Excel or Word files on demand.
     </p>
     <p>
-      This document explains <strong>what was broken before we started</strong>, <strong>what we have already fixed</strong>, and <strong>what we should build next</strong>. The eight agents proposed in Section 4 cover every remaining department â€” Compliance, Finance, Quality, Sales, Executive, HR, and Procurement â€” with a clear statement of time saved, risk reduced, or revenue protected for each. The total investment required is a <strong>Claude Code Team license at approximately $2,400 per year</strong>. This is the tool that allowed one person to build the equivalent of a $60,000â€“$100,000 consulting engagement in under two weeks.
+      This document explains <strong>what was broken before we started</strong>, <strong>what we have already fixed</strong>, and <strong>what we should build next</strong>. The eight agents proposed in Section 4 cover every remaining department: Compliance, Finance, Quality, Sales, Executive, HR, and Procurement, with a clear statement of time saved, risk reduced, or revenue protected for each. The total investment required is a <strong>Claude Code Team license at approximately $2,400 per year</strong>. This is the tool that allowed one person to build the equivalent of a $60,000&ndash;$100,000 consulting engagement in under two weeks.
     </p>
   </div>
 
   <!-- SECTION 1: ISSUES -->
   <div class="section">
-    <div class="section-label">Section 1 â€” Current State</div>
+    <div class="section-label">Section 1: Current State</div>
     <h2 class="section-title">Problems Found in the Existing Copilot Deployment</h2>
     <p class="section-intro">
-      Before Phase 2 began, a diagnostic audit of the original "ERP Control Tower" agent revealed six structural problems. These were not minor configuration issues â€” several of them caused the agent to actively mislead users. They are documented here so management understands the baseline we are building from.
+      Before Phase 2 began, a diagnostic audit of the original "ERP Control Tower" agent revealed six structural problems. These were not minor configuration issues. Several caused the agent to actively mislead users. They are documented here so management understands the baseline we are building from.
     </p>
     <div class="issues-grid">
 
       <div class="issue-card">
         <div class="issue-severity">Critical</div>
-        <div class="issue-title">Broken Export Flow â€” Every Download Link Failed</div>
-        <div class="issue-desc">The Excel export tool referenced a Power Automate flow that had been deleted or had lost its connection credentials. Every time a user asked to "export that to Excel," the agent attempted the flow, received a silent failure, and either produced a dead link or refused to export. This had been in place since the agent was published in July 2026 â€” users assumed the export feature simply did not work.</div>
-        <div class="issue-impact"><strong>Impact:</strong> Zero successful exports for any user since go-live. The core value proposition of the agent â€” a downloadable BC data extract â€” was entirely non-functional.</div>
+        <div class="issue-title">Broken Export Flow: Every Download Link Failed</div>
+        <div class="issue-desc">The Excel export tool referenced a Power Automate flow that had been deleted or had lost its connection credentials. Every time a user asked to "export that to Excel," the agent attempted the flow, received a silent failure, and either produced a dead link or refused to export. This had been in place since the agent was published in July 2026. Users assumed the export feature simply did not work.</div>
+        <div class="issue-impact"><strong>Impact:</strong> Zero successful exports for any user since go-live. The core value proposition of the agent, a downloadable BC data extract, was entirely non-functional.</div>
       </div>
 
       <div class="issue-card">
         <div class="issue-severity">Critical</div>
         <div class="issue-title">Web Search Enabled with No Knowledge Sources</div>
-        <div class="issue-desc">The agent had Web Search turned on and no knowledge sources (SharePoint, documents, or data files) configured. This means when a user asked a question, the agent was free to answer using publicly available information from the internet â€” not our Business Central data. An agent that is supposed to tell you Rubicon's open purchase orders could instead return general information about cannabis procurement from industry websites.</div>
-        <div class="issue-impact"><strong>Impact:</strong> Unreliable answers. Any response that looked plausible but was sourced from the web rather than BC was undetectable to the end user â€” and could be acted on operationally.</div>
+        <div class="issue-desc">The agent had Web Search turned on and no knowledge sources (SharePoint, documents, or data files) configured. This means when a user asked a question, the agent was free to answer using publicly available information from the internet rather than our Business Central data. An agent that is supposed to tell you Rubicon's open purchase orders could instead return general information about cannabis procurement from industry websites.</div>
+        <div class="issue-impact"><strong>Impact:</strong> Unreliable answers. Any response that looked plausible but was sourced from the web rather than BC was undetectable to the end user, and could be acted on operationally.</div>
       </div>
 
       <div class="issue-card warn">
         <div class="issue-severity">High</div>
         <div class="issue-title">Business Central MCP Query Timeouts</div>
-        <div class="issue-desc">When the agent attempted broad, unfiltered queries against the inventory or lot-tracking pages in BC â€” such as "show me all inventory" â€” the MCP connector would hang for over 100 seconds before timing out. Conversely, overly narrow queries (filtering by a specific lot attribute that does not exist in that table) return zero rows with no explanation. There were no guardrails in the agent instructions to prevent either failure mode.</div>
-        <div class="issue-impact"><strong>Impact:</strong> Users received either a frozen chat window or an empty table. Many concluded that the agent simply did not have access to BC data â€” when the data was there, just inaccessible due to query structure.</div>
+        <div class="issue-desc">When the agent attempted broad, unfiltered queries against the inventory or lot-tracking pages in BC, such as "show me all inventory", the MCP connector would hang for over 100 seconds before timing out. Conversely, overly narrow queries (filtering by a specific lot attribute that does not exist in that table) return zero rows with no explanation. There were no guardrails in the agent instructions to prevent either failure mode.</div>
+        <div class="issue-impact"><strong>Impact:</strong> Users received either a frozen chat window or an empty table. Many concluded that the agent simply did not have access to BC data, when the data was there, just inaccessible due to query structure.</div>
       </div>
 
       <div class="issue-card warn">
         <div class="issue-severity">High</div>
         <div class="issue-title">No Word Export Capability</div>
-        <div class="issue-desc">The original agent instructions explicitly told it to decline Word export requests and offer only Excel. For departments that produce shift reports, compliance summaries, or board briefings â€” all of which are Word documents â€” this meant the agent was useless for the last step of their workflow. They still had to manually copy, paste, and format output into a Word document.</div>
+        <div class="issue-desc">The original agent instructions explicitly told it to decline Word export requests and offer only Excel. For departments that produce shift reports, compliance summaries, or board briefings (all of which are Word documents) this meant the agent was useless for the last step of their workflow. They still had to manually copy, paste, and format output into a Word document.</div>
         <div class="issue-impact"><strong>Impact:</strong> Production Tracker, QA batch release, and any executive summary use cases were effectively blocked from completion inside the agent.</div>
       </div>
 
@@ -475,13 +475,13 @@
         <div class="issue-severity">High</div>
         <div class="issue-title">No Self-Serve Reporting Across Departments</div>
         <div class="issue-desc">Outside of the single ERP Control Tower agent, there was no AI-assisted query layer for any department. Procurement staff log into BC and navigate to purchase order screens manually. Sales reps email or call the operations team to find out if an order has shipped. Finance analysts run the same BC report and export to Excel every week manually. Every routine data question requires either BC training or a dependency on a colleague who has it.</div>
-        <div class="issue-impact"><strong>Impact:</strong> Estimated 15â€“25 hours per week of avoidable manual lookup time across all departments combined. This is time that could be recovered with purpose-built agents.</div>
+        <div class="issue-impact"><strong>Impact:</strong> Estimated 15&ndash;25 hours per week of avoidable manual lookup time across all departments combined. This is time that could be recovered with purpose-built agents.</div>
       </div>
 
       <div class="issue-card info">
         <div class="issue-severity">Opportunity</div>
-        <div class="issue-title">Five BC Pages Available â€” Only One Was Being Used</div>
-        <div class="issue-desc">Our Business Central MCP connector exposes five data pages: SalesOrders (PAG30028), PurchaseOrders (PAG30066), ProdOrders (PAG70645070), CnbecInventories (PAG70689723), and CnbecSalesLines (PAG70689729). The original ERP Control Tower used all five in a single generalist agent. Phase 2 is splitting these into purpose-built, department-specific agents â€” one per function â€” so that each team gets an agent tuned to their exact queries and vocabulary.</div>
+        <div class="issue-title">Five BC Pages Available, Only One Was Being Used</div>
+        <div class="issue-desc">Our Business Central MCP connector exposes five data pages: SalesOrders (PAG30028), PurchaseOrders (PAG30066), ProdOrders (PAG70645070), CnbecInventories (PAG70689723), and CnbecSalesLines (PAG70689729). The original ERP Control Tower used all five in a single generalist agent. Phase 2 is splitting these into purpose-built, department-specific agents, one per function, so that each team gets an agent tuned to their exact queries and vocabulary.</div>
         <div class="issue-impact"><strong>Opportunity:</strong> Each of these pages maps to a distinct department workflow. Dedicated agents mean faster, more reliable answers and a cleaner user experience than a single catch-all agent.</div>
       </div>
 
@@ -490,7 +490,7 @@
 
   <!-- SECTION 2: AGENTS BUILT -->
   <div class="section">
-    <div class="section-label">Section 2 â€” Phase 2 Build Progress</div>
+    <div class="section-label">Section 2: Phase 2 Build Progress</div>
     <h2 class="section-title">Agents Built and Published to Date</h2>
     <p class="section-intro">
       All five Phase 2 agents follow a consistent architecture: Microsoft authentication via SSO (users do not need separate credentials), a strict read-only instruction set that prevents any modification to BC records, a hard cap of five BC MCP calls per query to prevent timeouts, and both Excel and Word export capabilities via Power Automate flows we rebuilt from scratch. Web search is disabled on every agent.
@@ -502,7 +502,7 @@
         <div>
           <div class="agent-name">Inventory Watchtower</div>
           <div class="agent-dept">Operations / Warehouse</div>
-          <div class="agent-desc">Gives the operations team instant access to current stock levels, lot aging, and low-stock exceptions sourced from the CnbecInventories BC page. Staff can ask "which SKUs are below reorder point?", "show me lot ages over 90 days", or "what is on hand for strain X?" and receive a formatted table in seconds â€” with an Excel export for buyer review or weekly stock meeting distribution. The agent is specifically constrained to filter by item, lot, or location before returning data, which prevents the timeout failures seen in the original agent.</div>
+          <div class="agent-desc">Gives the operations team instant access to current stock levels, lot aging, and low-stock exceptions sourced from the CnbecInventories BC page. Staff can ask "which SKUs are below reorder point?", "show me lot ages over 90 days", or "what is on hand for strain X?" and receive a formatted table in seconds, with an Excel export for buyer review or weekly stock meeting distribution. The agent is specifically constrained to filter by item, lot, or location before returning data, which prevents the timeout failures seen in the original agent.</div>
           <div class="agent-caps">
             <span class="cap-tag">BC: CnbecInventories</span>
             <span class="cap-tag">Excel export</span>
@@ -518,7 +518,7 @@
         <div>
           <div class="agent-name">Procurement Assistant</div>
           <div class="agent-dept">Purchasing / Supply Chain</div>
-          <div class="agent-desc">Surfaces open and overdue purchase orders, expected receipt dates, and vendor spend summaries from the PurchaseOrders BC page. Buyers can ask "show me all POs due this week", "which vendors have overdue deliveries?", or "what is our total committed spend with supplier Y this quarter?" without opening BC. The Excel export feeds directly into weekly buyer review meetings â€” previously a 45-minute manual extract process. Word export generates a formatted overdue PO letter for vendor escalation communications.</div>
+          <div class="agent-desc">Surfaces open and overdue purchase orders, expected receipt dates, and vendor spend summaries from the PurchaseOrders BC page. Buyers can ask "show me all POs due this week", "which vendors have overdue deliveries?", or "what is our total committed spend with supplier Y this quarter?" without opening BC. The Excel export feeds directly into weekly buyer review meetings (previously a 45-minute manual extract process). Word export generates a formatted overdue PO letter for vendor escalation communications.</div>
           <div class="agent-caps">
             <span class="cap-tag">BC: PurchaseOrders</span>
             <span class="cap-tag">Excel &amp; Word export</span>
@@ -533,7 +533,7 @@
         <div>
           <div class="agent-name">Production Tracker</div>
           <div class="agent-dept">Production / Operations</div>
-          <div class="agent-desc">Queries the ProdOrders BC page to answer questions about production order status, quantities planned versus finished, and upcoming schedule gaps. Production managers can ask "what production orders are due to finish this week?", "how many kg were planned vs. actual for batch #X?", or "show me all orders in status Released." The Word export generates a formatted shift report that can be distributed to the production floor team without any additional editing â€” directly resolving the manual Word copy-paste workflow that existed before.</div>
+          <div class="agent-desc">Queries the ProdOrders BC page to answer questions about production order status, quantities planned versus finished, and upcoming schedule gaps. Production managers can ask "what production orders are due to finish this week?", "how many kg were planned vs. actual for batch #X?", or "show me all orders in status Released." The Word export generates a formatted shift report that can be distributed to the production floor team without any additional editing, directly resolving the manual Word copy-paste workflow that existed before.</div>
           <div class="agent-caps">
             <span class="cap-tag">BC: ProdOrders</span>
             <span class="cap-tag">Excel &amp; Word export</span>
@@ -549,7 +549,7 @@
         <div>
           <div class="agent-name">Sales Desk Agent</div>
           <div class="agent-dept">Sales / Customer Service</div>
-          <div class="agent-desc">Covers both SalesOrders and CnbecSalesLines BC pages â€” the two tables needed to answer the most common sales questions. Sales reps can ask "what is the status of order #RO-4421?", "show me all open lines for customer BC Cannabis Stores", or "which orders are past due for shipment this week?" All three of these previously required either a BC-trained staff member or an email to operations. The Excel export produces a backorder summary that can be sent directly to a provincial buyer during account management calls. Currently in final configuration â€” web search disable and suggested prompts pending.</div>
+          <div class="agent-desc">Covers both SalesOrders and CnbecSalesLines BC pages, the two tables needed to answer the most common sales questions. Sales reps can ask "what is the status of order #RO-4421?", "show me all open lines for customer BC Cannabis Stores", or "which orders are past due for shipment this week?" All three of these previously required either a BC-trained staff member or an email to operations. The Excel export produces a backorder summary that can be sent directly to a provincial buyer during account management calls. Currently in final configuration: web search disable and suggested prompts pending.</div>
           <div class="agent-caps">
             <span class="cap-tag">BC: SalesOrders</span>
             <span class="cap-tag">BC: CnbecSalesLines</span>
@@ -565,7 +565,7 @@
         <div>
           <div class="agent-name">SOP Knowledge Agent</div>
           <div class="agent-dept">Regulatory / Quality / All Departments</div>
-          <div class="agent-desc">Unlike the four BC-connected agents above, this agent is grounded in SharePoint â€” specifically the Rubicon Organics document library containing our Standard Operating Procedures, Health Canada licence conditions, GACP/GMP protocols, and training materials. Staff can ask "what is the SOP for cannabis destruction?", "what are our licence conditions for the outdoor grow site?", or "walk me through the deviation reporting procedure." The agent cites the source document and section for every answer â€” so it is auditable. Requires the SharePoint library path to be confirmed before build begins.</div>
+          <div class="agent-desc">Unlike the four BC-connected agents above, this agent is grounded in SharePoint, specifically the Rubicon Organics document library containing our Standard Operating Procedures, Health Canada licence conditions, GACP/GMP protocols, and training materials. Staff can ask "what is the SOP for cannabis destruction?", "what are our licence conditions for the outdoor grow site?", or "walk me through the deviation reporting procedure." The agent cites the source document and section for every answer, making it fully auditable. Requires the SharePoint library path to be confirmed before build begins.</div>
           <div class="agent-caps">
             <span class="cap-tag">SharePoint knowledge</span>
             <span class="cap-tag">Document citations</span>
@@ -581,8 +581,8 @@
 
   <!-- SECTION 3: PROPOSED AGENTS -->
   <div class="section">
-    <div class="section-label">Section 3 â€” Expansion Roadmap</div>
-    <h2 class="section-title">Eight Proposed Agents â€” Department Gap Analysis &amp; ROI</h2>
+    <div class="section-label">Section 3: Expansion Roadmap</div>
+    <h2 class="section-title">Eight Proposed Agents: Department Gap Analysis &amp; ROI</h2>
     <p class="section-intro">
       The five agents above cover Operations, Procurement, Production, and Sales. The following eight agents address the remaining departments where staff currently have no AI-assisted access to BC or SharePoint data. Each proposal includes the specific business problem, the types of questions the agent will answer, and a quantified outcome statement.
     </p>
@@ -605,7 +605,7 @@
         <div class="proposal-body">
           <div class="proposal-body-inner">
             <p class="prop-why">
-              Cannabis producers operate under the Cannabis Act and its regulations, which impose strict record-keeping, reporting, and destruction requirements. Health Canada inspectors can request lot disposition records, destruction witnesses, and licence condition compliance evidence at any time. Currently, answering an inspector's question requires a staff member to manually search SharePoint, BC, and email chains â€” a process that takes hours and carries the risk of missed records or inconsistent answers. A single compliance failure can result from a delayed or incomplete response, not from an actual violation.
+              Cannabis producers operate under the Cannabis Act and its regulations, which impose strict record-keeping, reporting, and destruction requirements. Health Canada inspectors can request lot disposition records, destruction witnesses, and licence condition compliance evidence at any time. Currently, answering an inspector's question requires a staff member to manually search SharePoint, BC, and email chains, a process that takes hours and carries the risk of missed records or inconsistent answers. A single compliance failure can result from a delayed or incomplete response, not from an actual violation.
             </p>
             <div class="prop-section-head">Example Queries This Agent Answers</div>
             <div class="prop-queries">
@@ -617,9 +617,9 @@
             <div class="prop-section-head">Outcomes &amp; ROI</div>
             <ul class="prop-outcomes">
               <li><strong>Regulatory inspection readiness in minutes, not hours.</strong> Inspector asks a question; the agent returns a formatted, citable answer in under 60 seconds from BC and SharePoint data.</li>
-              <li><strong>Proactive expiry monitoring.</strong> Daily or weekly query surfaces lots approaching expiry before they become a compliance event â€” not after.</li>
+              <li><strong>Proactive expiry monitoring.</strong> Daily or weekly query surfaces lots approaching expiry before they become a compliance event, not after.</li>
               <li><strong>Word export for Health Canada submissions.</strong> Destruction summaries, lot reports, and compliance narratives exported in properly formatted Word documents ready for submission.</li>
-              <li><strong>Time saved: 4â€“6 hours/week</strong> across QA and Regulatory staff currently doing manual record searches.</li>
+              <li><strong>Time saved: 4&ndash;6 hours/week</strong> across QA and Regulatory staff currently doing manual record searches.</li>
             </ul>
             <div class="prop-tags">
               <span class="prop-tag">BC: CnbecInventories</span>
@@ -648,7 +648,7 @@
         <div class="proposal-body">
           <div class="proposal-body-inner">
             <p class="prop-why">
-              The Finance team currently generates reports by logging into Business Central, running built-in report templates, and exporting to Excel â€” where they then build pivot tables and format the output before distribution. This cycle repeats weekly for AR aging, monthly for budget vs. actual, and on demand for variance analysis. For a cannabis company where COGS complexity (strain-level cost allocation, packaging, destruction write-downs) makes even simple variance questions non-trivial, this is not a 10-minute task. Every one-off question from a department head â€” "what did we spend on packaging last quarter?" â€” triggers a manual BC session.
+              The Finance team currently generates reports by logging into Business Central, running built-in report templates, and exporting to Excel, where they then build pivot tables and format the output before distribution. This cycle repeats weekly for AR aging, monthly for budget vs. actual, and on demand for variance analysis. For a cannabis company where COGS complexity (strain-level cost allocation, packaging, destruction write-downs) makes even simple variance questions non-trivial, this is not a 10-minute task. Every one-off question from a department head, for example "what did we spend on packaging last quarter?", triggers a manual BC session.
             </p>
             <div class="prop-section-head">Example Queries This Agent Answers</div>
             <div class="prop-queries">
@@ -659,9 +659,9 @@
             </div>
             <div class="prop-section-head">Outcomes &amp; ROI</div>
             <ul class="prop-outcomes">
-              <li><strong>Self-serve AR aging.</strong> Credit and collections questions answered instantly â€” no more weekly export-and-pivot cycle to find overdue customer balances.</li>
+              <li><strong>Self-serve AR aging.</strong> Credit and collections questions answered instantly, no more weekly export-and-pivot cycle to find overdue customer balances.</li>
               <li><strong>On-demand budget vs. actual.</strong> Department heads can check their own spend without submitting a request to Finance, reducing interruptions significantly.</li>
-              <li><strong>Excel export in one step.</strong> The formatted output becomes a shareable report â€” no additional formatting work required.</li>
+              <li><strong>Excel export in one step.</strong> The formatted output becomes a shareable report with no additional formatting work required.</li>
               <li><strong>At $65/hr Finance rate, 8 hrs/wk recovered = approximately $27,000/year in recaptured capacity.</strong></li>
             </ul>
             <div class="prop-tags">
@@ -678,19 +678,19 @@
         <div class="proposal-head">
           <div class="proposal-rail"></div>
           <div class="proposal-head-inner">
-            <div class="prop-dept-label">Sales â€” Provincial &amp; B2B Accounts</div>
+            <div class="prop-dept-label">Sales: Provincial and B2B Accounts</div>
             <div class="prop-name">Buyer Allocation Agent</div>
             <div class="prop-tagline">Provincial distributor order status, OCS/BCCS fill rates, allocation gap alerts, shipment readiness</div>
           </div>
           <div class="proposal-roi">
-            <div class="roi-val">Fill rate</div>
-            <div class="roi-lbl">Revenue protection &amp; delisting prevention</div>
+            <div class="roi-val">3&ndash;5/day</div>
+            <div class="roi-lbl">Daily ops interrupts from sales eliminated</div>
           </div>
         </div>
         <div class="proposal-body">
           <div class="proposal-body-inner">
             <p class="prop-why">
-              Rubicon sells through provincial cannabis boards including OCS (Ontario) and BCCS (BC). These buyers operate on strict fill-rate requirements â€” consistently missing allocations risks delisting, which would be a material revenue event. Currently, tracking whether a specific customer order has shipped, which lines are partially filled, and whether we are on track for the week's commitments requires a BC-trained staff member. Sales account managers do not have that training, so they interrupt the operations team multiple times a day for status updates that should be self-serve.
+              Rubicon sells through provincial cannabis boards including OCS (Ontario) and BCCS (BC). These buyers operate on strict fill-rate requirements. Consistently missing allocations risks delisting, which would be a material revenue event. Currently, tracking whether a specific customer order has shipped, which lines are partially filled, and whether we are on track for the week's commitments requires a BC-trained staff member. Sales account managers do not have that training, so they interrupt the operations team multiple times a day for status updates that should be self-serve.
             </p>
             <div class="prop-section-head">Example Queries This Agent Answers</div>
             <div class="prop-queries">
@@ -701,10 +701,10 @@
             </div>
             <div class="prop-section-head">Outcomes &amp; ROI</div>
             <ul class="prop-outcomes">
-              <li><strong>Account managers self-serve.</strong> Eliminates an estimated 3â€“5 interruptions per day to the operations team from sales staff checking order status.</li>
-              <li><strong>Fill rate visibility before a miss occurs.</strong> The agent surfaces at-risk orders days before the ship date â€” not after a buyer complaint.</li>
+              <li><strong>Account managers self-serve.</strong> Eliminates an estimated 3&ndash;5 interruptions per day to the operations team from sales staff checking order status.</li>
+              <li><strong>Fill rate visibility before a miss occurs.</strong> The agent surfaces at-risk orders days before the ship date, not after a buyer complaint.</li>
               <li><strong>Excel export for buyer communication.</strong> Produces a formatted order status sheet that can be sent directly to a provincial buyer during an account review call.</li>
-              <li><strong>Delisting prevention ROI is asymmetric</strong> â€” a single provincial listing loss could represent $500kâ€“$2M in annual revenue.</li>
+              <li><strong>Delisting prevention ROI is asymmetric.</strong> A single provincial listing loss could represent $500k&ndash;$2M in annual revenue.</li>
             </ul>
             <div class="prop-tags">
               <span class="prop-tag">BC: SalesOrders</span>
@@ -726,14 +726,14 @@
             <div class="prop-tagline">Batch release checklists, CoA status, deviation lookups, SOP step retrieval, open hold queries</div>
           </div>
           <div class="proposal-roi">
-            <div class="roi-val">2â€“3 days</div>
+            <div class="roi-val">2&ndash;3 days</div>
             <div class="roi-lbl">Faster average lot release cycle</div>
           </div>
         </div>
         <div class="proposal-body">
           <div class="proposal-body-inner">
             <p class="prop-why">
-              Cannabis lot release is a multi-step quality process: the QA manager must confirm that the Certificate of Analysis has been received, that no open deviations exist against the lot, that the batch record is complete, and that all SOP steps have been followed. Today this involves opening BC to check lot status, searching SharePoint for the applicable SOP, cross-referencing the deviation log (also in SharePoint), and checking email for the CoA from the lab. A single lot release review can take 30â€“90 minutes. The agent does not replace the QA manager's judgment â€” it assembles the information they need in one place so the review takes 5 minutes instead of 90.
+              Cannabis lot release is a multi-step quality process: the QA manager must confirm that the Certificate of Analysis has been received, that no open deviations exist against the lot, that the batch record is complete, and that all SOP steps have been followed. Today this involves opening BC to check lot status, searching SharePoint for the applicable SOP, cross-referencing the deviation log (also in SharePoint), and checking email for the CoA from the lab. A single lot release review can take 30&ndash;90 minutes. The agent does not replace the QA manager's judgment. It assembles the information they need in one place so the review takes 5 minutes instead of 90.
             </p>
             <div class="prop-section-head">Example Queries This Agent Answers</div>
             <div class="prop-queries">
@@ -744,10 +744,10 @@
             </div>
             <div class="prop-section-head">Outcomes &amp; ROI</div>
             <ul class="prop-outcomes">
-              <li><strong>Release cycle reduction.</strong> Assembling all release information takes 5 minutes via agent vs. 30â€“90 minutes manually â€” an 85% reduction in information-gathering time per lot.</li>
-              <li><strong>Faster revenue recognition.</strong> Finished goods cannot be invoiced until released. Releasing 2â€“3 days sooner per lot has direct cash flow implications at Rubicon's production volumes.</li>
-              <li><strong>Audit trail.</strong> The agent's Word export produces a formatted release summary â€” a timestamped, citable record of what information was reviewed at the time of release.</li>
-              <li><strong>Deviation visibility.</strong> The agent surfaces open deviations against a lot before the QA manager starts the review â€” preventing sign-off errors where a deviation was missed.</li>
+              <li><strong>Release cycle reduction.</strong> Assembling all release information takes 5 minutes via agent vs. 30&ndash;90 minutes manually, an 85% reduction in information-gathering time per lot.</li>
+              <li><strong>Faster revenue recognition.</strong> Finished goods cannot be invoiced until released. Releasing 2&ndash;3 days sooner per lot has direct cash flow implications at Rubicon's production volumes.</li>
+              <li><strong>Audit trail.</strong> The agent's Word export produces a formatted release summary: a timestamped, citable record of what information was reviewed at the time of release.</li>
+              <li><strong>Deviation visibility.</strong> The agent surfaces open deviations against a lot before the QA manager starts the review, preventing sign-off errors where a deviation was missed.</li>
             </ul>
             <div class="prop-tags">
               <span class="prop-tag">BC: CnbecInventories</span>
@@ -764,7 +764,7 @@
         <div class="proposal-head">
           <div class="proposal-rail"></div>
           <div class="proposal-head-inner">
-            <div class="prop-dept-label">Executive Leadership â€” CEO / COO / CFO</div>
+            <div class="prop-dept-label">Executive Leadership: CEO, COO, CFO</div>
             <div class="prop-name">Executive Dashboard Agent</div>
             <div class="prop-tagline">Weekly KPI summary, production vs. sales gap analysis, cash flow narrative, board-ready briefing generation</div>
           </div>
@@ -776,7 +776,7 @@
         <div class="proposal-body">
           <div class="proposal-body-inner">
             <p class="prop-why">
-              Before every board meeting or weekly leadership review, a Finance or Operations analyst spends 1â€“2 hours pulling production volumes from BC, sales figures from BC, and inventory levels â€” then formatting them into a table or slide for the executive team. This is entirely mechanical work. The information exists in Business Central; the only value the analyst adds is knowing which fields to query and how to lay them out. The Executive Dashboard Agent performs this assembly automatically, allowing leadership to ask for the weekly brief on demand rather than waiting for a scheduled report, and allowing the analyst to spend that time on actual analysis.
+              Before every board meeting or weekly leadership review, a Finance or Operations analyst spends 1&ndash;2 hours pulling production volumes from BC, sales figures from BC, and inventory levels, then formatting them into a table or slide for the executive team. This is entirely mechanical work. The information exists in Business Central; the only value the analyst adds is knowing which fields to query and how to lay them out. The Executive Dashboard Agent performs this assembly automatically, allowing leadership to ask for the weekly brief on demand rather than waiting for a scheduled report, and allowing the analyst to spend that time on actual analysis.
             </p>
             <div class="prop-section-head">Example Queries This Agent Answers</div>
             <div class="prop-queries">
@@ -787,9 +787,9 @@
             </div>
             <div class="prop-section-head">Outcomes &amp; ROI</div>
             <ul class="prop-outcomes">
-              <li><strong>On-demand leadership visibility.</strong> The CEO can ask "how are we tracking against plan this week?" at 7am before a board call â€” not wait until 10am when the analyst finishes the extract.</li>
+              <li><strong>On-demand leadership visibility.</strong> The CEO can ask "how are we tracking against plan this week?" at 7am before a board call rather than waiting until 10am when the analyst finishes the extract.</li>
               <li><strong>Word export generates a board-ready brief.</strong> Formatted, professional Word document ready to share with directors without any further editing.</li>
-              <li><strong>Production-vs-sales gap visibility.</strong> Surfaces mismatches between what production is planning to make and what sales has committed to deliver â€” before those gaps become a problem.</li>
+              <li><strong>Production-vs-sales gap visibility.</strong> Surfaces mismatches between what production is planning to make and what sales has committed to deliver, before those gaps become a problem.</li>
               <li><strong>At $80/hr analyst rate, 2 hrs/week recovered = approximately $8,300/year in recaptured capacity.</strong></li>
             </ul>
             <div class="prop-tags">
@@ -806,31 +806,31 @@
         <div class="proposal-head">
           <div class="proposal-rail"></div>
           <div class="proposal-head-inner">
-            <div class="prop-dept-label">Finance / Operations â€” Margin Management</div>
+            <div class="prop-dept-label">Finance / Operations: Margin Management</div>
             <div class="prop-name">Cost Controller Agent</div>
             <div class="prop-tagline">Standard cost vs. actual, yield variance by strain and SKU, COGS drill-down per lot, outlier identification</div>
           </div>
           <div class="proposal-roi">
-            <div class="roi-val">Margin</div>
-            <div class="roi-lbl">Yield &amp; cost variance early warning</div>
+            <div class="roi-val">In-cycle</div>
+            <div class="roi-lbl">Variance caught during production, not at month-end close</div>
           </div>
         </div>
         <div class="proposal-body">
           <div class="proposal-body-inner">
             <p class="prop-why">
-              Cannabis COGS is significantly more complex than most consumer goods. Each lot carries a blended cost including growing inputs (nutrients, labour, energy), post-harvest processing, packaging materials, third-party lab testing, destruction write-downs for non-sellable biomass, and allocated overhead. Variance between standard cost and actual cost is currently caught only during month-end close â€” by which point the production cycle that caused the variance has already completed. The Cost Controller Agent surfaces yield and cost variances at the lot level during the production cycle, allowing the operations team to investigate and correct before month-end rather than after.
+              Cannabis COGS is significantly more complex than most consumer goods. Each lot carries a blended cost including growing inputs (nutrients, labour, energy), post-harvest processing, packaging materials, third-party lab testing, destruction write-downs for non-sellable biomass, and allocated overhead. Variance between standard cost and actual cost is currently caught only during month-end close, by which point the production cycle that caused the variance has already completed. The Cost Controller Agent surfaces yield and cost variances at the lot level during the production cycle, allowing the operations team to investigate and correct before month-end rather than after.
             </p>
             <div class="prop-section-head">Example Queries This Agent Answers</div>
             <div class="prop-queries">
               <div class="query-item">Which production orders this month have a yield more than 10% below the planned quantity?</div>
-              <div class="query-item">Show me the COGS breakdown for lot RHC-2406-14 â€” labour, materials, and overhead.</div>
+              <div class="query-item">Show me the COGS breakdown for lot RHC-2406-14: labour, materials, and overhead.</div>
               <div class="query-item">Which strains have had the highest cost variance vs. standard over the last 90 days?</div>
               <div class="query-item">What was our total destruction write-down for Q2?</div>
             </div>
             <div class="prop-section-head">Outcomes &amp; ROI</div>
             <ul class="prop-outcomes">
-              <li><strong>In-cycle variance detection.</strong> Outlier lots are flagged during production, not at month-end â€” allowing root cause investigation while the evidence is fresh.</li>
-              <li><strong>Strain-level profitability visibility.</strong> If a specific strain consistently underperforms on yield, management can see it in data â€” not estimate it from memory.</li>
+              <li><strong>In-cycle variance detection.</strong> Outlier lots are flagged during production, not at month-end, allowing root cause investigation while the evidence is fresh.</li>
+              <li><strong>Strain-level profitability visibility.</strong> If a specific strain consistently underperforms on yield, management can see it in data rather than estimating from memory.</li>
               <li><strong>Excel export for month-end preparation.</strong> The variance summary exports directly into the Finance month-end workbook, reducing close preparation time.</li>
               <li><strong>Even a 1% improvement in yield across production volume represents material dollar savings</strong> in a margin-constrained cannabis market.</li>
             </ul>
@@ -861,7 +861,7 @@
         <div class="proposal-body">
           <div class="proposal-body-inner">
             <p class="prop-why">
-              A licensed cannabis production facility must maintain GMP-trained staff on the floor at all times. Health Canada can and does audit staff training records during inspections â€” missing or expired certifications are a licence condition breach. Currently, tracking who is GMP-certified, who needs renewal, and whether a given shift has adequate certified coverage requires the HR manager to search through a SharePoint training tracker manually. When a production manager calls HR on a Friday afternoon to ask "do we have enough GMP-certified staff for the Saturday harvest shift?" â€” that question should have an instant answer.
+              A licensed cannabis production facility must maintain GMP-trained staff on the floor at all times. Health Canada can and does audit staff training records during inspections. Missing or expired certifications are a licence condition breach. Currently, tracking who is GMP-certified, who needs renewal, and whether a given shift has adequate certified coverage requires the HR manager to search through a SharePoint training tracker manually. When a production manager calls HR on a Friday afternoon to ask "do we have enough GMP-certified staff for the Saturday harvest shift?" That question should have an instant answer.
             </p>
             <div class="prop-section-head">Example Queries This Agent Answers</div>
             <div class="prop-queries">
@@ -873,8 +873,8 @@
             <div class="prop-section-head">Outcomes &amp; ROI</div>
             <ul class="prop-outcomes">
               <li><strong>Inspection readiness.</strong> Health Canada asks for training records; the agent produces them in 30 seconds from SharePoint instead of a 30-minute manual search.</li>
-              <li><strong>Proactive renewal tracking.</strong> Certifications flagged before they expire â€” not discovered lapsed during an inspection.</li>
-              <li><strong>Production manager self-serve.</strong> Shift coverage questions answered without calling HR â€” eliminating a recurring interruption pattern.</li>
+              <li><strong>Proactive renewal tracking.</strong> Certifications flagged before they expire, not discovered lapsed during an inspection.</li>
+              <li><strong>Production manager self-serve.</strong> Shift coverage questions answered without calling HR, eliminating a recurring interruption pattern.</li>
               <li><strong>Reduces HR admin time by an estimated 3 hours/week</strong> on routine certification and scheduling compliance queries.</li>
             </ul>
             <div class="prop-tags">
@@ -892,19 +892,19 @@
         <div class="proposal-head">
           <div class="proposal-rail"></div>
           <div class="proposal-head-inner">
-            <div class="prop-dept-label">Procurement â€” Strategic Intelligence</div>
+            <div class="prop-dept-label">Procurement: Strategic Intelligence</div>
             <div class="prop-name">Vendor Intelligence Agent</div>
             <div class="prop-tagline">Spend concentration analysis, vendor performance by on-time delivery, single-source risk identification, overdue POs by supplier</div>
           </div>
           <div class="proposal-roi">
-            <div class="roi-val">5â€“10%</div>
-            <div class="roi-lbl">Potential procurement savings from visibility</div>
+            <div class="roi-val">2 hrs</div>
+            <div class="roi-lbl">Quarterly vendor review prep time eliminated per cycle</div>
           </div>
         </div>
         <div class="proposal-body">
           <div class="proposal-body-inner">
             <p class="prop-why">
-              The Procurement Assistant (Agent #02 above) handles day-to-day PO tracking. The Vendor Intelligence Agent is a strategic layer on top of it â€” designed for the Procurement Manager or CFO rather than the buyer. It answers questions that require aggregation across many POs and vendors: which vendors are we most dependent on, which are consistently late, and where are we spending the most with the fewest suppliers. In a cannabis supply chain with highly specific input requirements (genetics, grow media, packaging with compliant labelling), single-source dependency is a real risk that should be visible on demand rather than discovered when a supplier goes out of business.
+              The Procurement Assistant (Agent #02 above) handles day-to-day PO tracking. The Vendor Intelligence Agent is a strategic layer on top of it, designed for the Procurement Manager or CFO rather than the buyer. It answers questions that require aggregation across many POs and vendors: which vendors are we most dependent on, which are consistently late, and where are we spending the most with the fewest suppliers. In a cannabis supply chain with highly specific input requirements (genetics, grow media, packaging with compliant labelling), single-source dependency is a real risk that should be visible on demand rather than discovered when a supplier goes out of business.
             </p>
             <div class="prop-section-head">Example Queries This Agent Answers</div>
             <div class="prop-queries">
@@ -915,8 +915,8 @@
             </div>
             <div class="prop-section-head">Outcomes &amp; ROI</div>
             <ul class="prop-outcomes">
-              <li><strong>Spend concentration visibility.</strong> A Pareto analysis of vendor spend that currently requires a full BC export and Excel pivot â€” available in 10 seconds.</li>
-              <li><strong>Supply chain risk identification.</strong> Single-source dependencies surfaced before they become disruptions â€” enabling proactive second-sourcing decisions.</li>
+              <li><strong>Spend concentration visibility.</strong> A Pareto analysis of vendor spend that currently requires a full BC export and Excel pivot, available in 10 seconds.</li>
+              <li><strong>Supply chain risk identification.</strong> Single-source dependencies surfaced before they become disruptions, enabling proactive second-sourcing decisions.</li>
               <li><strong>Vendor performance accountability.</strong> Late delivery data available for supplier review meetings without manual data preparation.</li>
               <li><strong>Excel export feeds directly into quarterly vendor review packages.</strong> Eliminates a 2-hour data preparation step per review cycle.</li>
             </ul>
@@ -935,16 +935,16 @@
 
   <!-- SECTION 4: INVESTMENT CASE -->
   <div class="section">
-    <div class="section-label">Section 4 â€” Investment Case</div>
-    <h2 class="section-title">Claude Code License â€” Cost vs. Delivered Value</h2>
+    <div class="section-label">Section 4: Investment Case</div>
+    <h2 class="section-title">Claude Code License: Cost vs. Delivered Value</h2>
     <p class="section-intro">
-      The agents described in this document were not built by a Power Platform consultant, a Microsoft partner, or a development team. They were built by a single team member using Claude Code â€” an AI-assisted development environment that acts as an autonomous build partner. It drafts agent instructions, configures tools and flows, writes test scripts, and operates the Copilot Studio browser interface â€” all directed and reviewed by the team member. The license cost is approximately $200 per month. The value already delivered in two weeks exceeds the annual cost of that license by more than 10x.
+      The agents described in this document were not built by a Power Platform consultant, a Microsoft partner, or a development team. They were built by a single team member using Claude Code, an AI-assisted development environment that acts as an autonomous build partner. It drafts agent instructions, configures tools and flows, writes test scripts, and operates the Copilot Studio browser interface, all directed and reviewed by the team member. The license cost is approximately $200 per month. The value already delivered in two weeks exceeds the annual cost of that license by more than 10x.
     </p>
     <div class="metrics-row">
       <div class="metric-card">
-        <div class="metric-val">4</div>
-        <div class="metric-title">Agents Built &amp; Published</div>
-        <div class="metric-desc">In under two weeks, with no external consultant and no dedicated development FTE</div>
+        <div class="metric-val">3</div>
+        <div class="metric-title">Agents Live in Production</div>
+        <div class="metric-desc">Published to Teams and in active use. Two more agents in final configuration (Sales Desk + SOP Knowledge)</div>
       </div>
       <div class="metric-card">
         <div class="metric-val amber">$200/mo</div>
@@ -954,12 +954,12 @@
       <div class="metric-card">
         <div class="metric-val">~20 hrs</div>
         <div class="metric-title">Actual Build Time</div>
-        <div class="metric-desc">For 4 agents including flow infrastructure. Claude Code handled configuration, instructions, and UI operations</div>
+        <div class="metric-desc">For 5 agents including full Power Automate flow infrastructure. Claude Code handled configuration, instructions, and UI operations</div>
       </div>
       <div class="metric-card">
         <div class="metric-val amber">$60k+</div>
         <div class="metric-title">Equivalent Consultant Cost</div>
-        <div class="metric-desc">A Microsoft Power Platform partner would charge $150â€“$300/hr for the same scope â€” 200â€“400 hrs minimum</div>
+        <div class="metric-desc">A Microsoft Power Platform partner would charge $150&ndash;$300/hr for the same scope (200&ndash;400 hrs minimum)</div>
       </div>
     </div>
 
@@ -994,7 +994,7 @@
           </tr>
           <tr class="highlight-row">
             <td><strong>Claude Code + existing Copilot Studio license (current approach)</strong></td>
-            <td><strong>13 agents (5 built + 8 proposed)</strong></td>
+            <td><strong>13 agents (3 live + 2 finalizing + 8 proposed)</strong></td>
             <td class="num good"><strong>~50 hrs total</strong></td>
             <td class="num good"><strong>$0</strong></td>
             <td class="num good"><strong>~$2,400/yr</strong></td>
@@ -1004,7 +1004,7 @@
         <tfoot>
           <tr>
             <td colspan="5"><strong>Savings vs. external consultant for the full 13-agent program</strong></td>
-            <td class="num good">$60,000â€“$120,000</td>
+            <td class="num good">$60,000&ndash;$120,000</td>
           </tr>
         </tfoot>
       </table>
@@ -1016,26 +1016,26 @@
     <div class="pitch-eyebrow">Management Recommendation</div>
     <h3>The Case for Approving the Claude Code License</h3>
     <p>
-      In two weeks, using only our existing Microsoft Copilot Studio environment and a Claude Code license, we have built four production agents that give the Operations, Procurement, Production, and Sales teams self-serve access to Business Central data for the first time. Each agent took hours to build, not weeks. Each one eliminates a category of manual work that was previously absorbing staff time daily. And each one was validated against our live PRODUCTION BC environment before being published to Teams.
+      In two weeks, using only our existing Microsoft Copilot Studio environment and a Claude Code license, we have built and published three production agents, with two more in final configuration, giving the Operations, Procurement, Production, and Sales teams self-serve access to Business Central data for the first time. Each agent took hours to build, not weeks. Each one eliminates a category of manual work that was previously absorbing staff time daily. And each one was validated against our live PRODUCTION BC environment before being published to Teams.
     </p>
     <p>The eight agents proposed in this document address every remaining department. When fully deployed, the agent fleet will cover:</p>
     <ul class="pitch-bullets">
-      <li><strong>Regulatory and Compliance</strong> â€” Health Canada inspection readiness in minutes, not hours</li>
-      <li><strong>Finance</strong> â€” AR aging, budget vs. actual, and variance analysis available on demand without a BC login</li>
-      <li><strong>Sales</strong> â€” Provincial buyer fill rates and allocation gaps surfaced before a miss occurs</li>
-      <li><strong>Quality Assurance</strong> â€” Lot release review time reduced by 85%</li>
-      <li><strong>Executive Leadership</strong> â€” Board briefings generated on demand from live BC data</li>
-      <li><strong>HR / Operations</strong> â€” GMP certification compliance and shift coverage answered in 30 seconds</li>
-      <li><strong>Procurement</strong> â€” Vendor performance and spend concentration visible without Excel pivots</li>
+      <li><strong>Regulatory and Compliance:</strong> Health Canada inspection readiness in minutes, not hours</li>
+      <li><strong>Finance:</strong> AR aging, budget vs. actual, and variance analysis available on demand without a BC login</li>
+      <li><strong>Sales:</strong> Provincial buyer fill rates and allocation gaps surfaced before a miss occurs</li>
+      <li><strong>Quality Assurance:</strong> Lot release review time reduced by 85%</li>
+      <li><strong>Executive Leadership:</strong> Board briefings generated on demand from live BC data</li>
+      <li><strong>HR and Operations:</strong> GMP certification compliance and shift coverage answered in 30 seconds</li>
+      <li><strong>Procurement:</strong> Vendor performance and spend concentration visible without Excel pivots</li>
     </ul>
     <p>
-      The total cost of the tooling that makes all of this possible is <strong>$2,400 per year</strong>. The equivalent scope through a Microsoft implementation partner would be budgeted at <strong>$60,000 to $120,000</strong> â€” and would take 3 to 6 months, not 2 weeks. The ask is straightforward: <strong>approve the Claude Code Team license and authorise the build program to continue.</strong> We are already more than halfway through Phase 2. The remaining agents can be delivered within weeks of approval, and the ROI is measurable from day one of deployment.
+      The total cost of the tooling that makes all of this possible is <strong>$2,400 per year</strong>. The equivalent scope through a Microsoft implementation partner would be budgeted at <strong>$60,000 to $120,000</strong>, and would take 3 to 6 months, not 2 weeks. The ask is straightforward: <strong>approve the Claude Code Team license and authorise the build program to continue.</strong> We are already more than halfway through Phase 2. The remaining agents can be delivered within weeks of approval, and the ROI is measurable from day one of deployment.
     </p>
   </div>
 
   <hr class="divider">
   <p style="font-size: 11.5px; color: var(--text-xmuted); margin-top: 18px; padding-bottom: 20px;">
-    Rubicon Organics â€” Confidential Internal Document Â· Dynamics 365 BC Environment: Default-3b797a6f-d1e5-437b-97ed-fddac9e6e5c7 Â· Company: Live_RHC Â· Prepared July 2026
+    Rubicon Organics | Confidential Internal Document &middot; Dynamics 365 BC Environment: Default-3b797a6f-d1e5-437b-97ed-fddac9e6e5c7 &middot; Company: Live_RHC &middot; Prepared July 2026
   </p>
 
 </div>
